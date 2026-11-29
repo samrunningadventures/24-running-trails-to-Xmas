@@ -45,9 +45,9 @@ window.TRAILS = [
       "images/Radiokootwijk3.jpg",
     ],
     intro: "Perfecte plek voor hardlopen of wandelen 🙏",
-    description: "",
+    description: "Bekijk de reel voor sfeerimpressie van de route",
     hashtags: ["hardlopen", "running", "trail", "trailrun", "radiokootwijk"],
-    instagramUrl: "https://www.instagram.com/reel/DUfuLEJiObz/",
+    instagramUrl: "https://www.instagram.com/sam.runninggirl/",
   },
 
   {
@@ -70,7 +70,30 @@ window.TRAILS = [
     intro: "Perfecte plek voor hardlopen of wandelen 🙏",
     description: "",
     hashtags: ["hardlopen", "running", "trail", "trailrun", "oisterwijksevennenenbossen"],
-    instagramUrl: "https://www.instagram.com/reel/DUfuLEJiObz/",
+    instagramUrl: "https://www.instagram.com/sam.runninggirl/",
+  },
+
+   {
+    day: 3,
+    title: "Stadpark Berg en Bos",
+    location: "Apeldoorn",
+    coords: [52.2153836, 5.9184079],
+    parking: "P2 Parkeerplaats Apenheul & Berg en Bos. Direct bij de start",
+    parkingQuery: "P2 parkeerplaats Apenheul & Berg en Bos.",
+    parkingCoords: null, // optioneel, bijv. [52.24, 5.93]
+    distance: "10km",
+    routes: "Gele route is 10km",
+    suitableFor: ["Hardlopen", "Wandelen"],
+    landscape: "forest", // forest | dunes | heath | river
+    images: [
+      { src: "images/Radiokootwijk.jpg", alt: "Radio Kootwijk", caption: "Schaapskooi" },
+      "images/Radiokootwijk2.jpg",
+      "images/Radiokootwijk3.jpg",
+    ],
+    intro: "Perfecte plek voor hardlopen of wandelen 🙏",
+    description: "",
+    hashtags: ["hardlopen", "running", "trail", "trailrun", "bergenbos"],
+    instagramUrl: "https://www.instagram.com/sam.runninggirl/",
   },
   
   // Dag 2 t/m 24: hier toevoegen
