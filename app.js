@@ -13,11 +13,12 @@
   /* ---------- Datum & ontgrendelen ---------- */
   function nlToday() {
     var parts = new Intl.DateTimeFormat("en-CA", {
-      timeZone: TZ, year: "numeric", month: "2-digit", day: "2-digit"
+      timeZone: TZ, year: "numeric", month: "2-digit", day: "2-digit",
+      hour: "2-digit", hourCycle: "h23"
     }).formatToParts(new Date());
     var o = {};
     parts.forEach(function (p) { o[p.type] = p.value; });
-    return { y: +o.year, m: +o.month, d: +o.day };
+    return { y: +o.year, m: +o.month, d: +o.day, hour: +o.hour };
   }
 
   function isReady(t) {
@@ -35,15 +36,17 @@
       location.replace(location.pathname + location.hash);
       return;
     }
-    today = previewDay === 0 ? { y: YEAR, m: 11, d: 30 } : { y: YEAR, m: 12, d: previewDay };
+    today = previewDay === 0 ? { y: YEAR, m: 11, d: 30, hour: 19 } : { y: YEAR, m: 12, d: previewDay, hour: 19 };
   }
 
-  var openCount = (function () {
-    if (today.y < YEAR) return 0;
-    if (today.y > YEAR) return 24;
-    if (today.m < 12) return 0;
-    return Math.min(today.d, 24);
-  })();
+  function countOpenDays(date) {
+    if (date.y < YEAR) return 0;
+    if (date.y > YEAR) return 24;
+    if (date.m < 12) return 0;
+    return Math.min(date.d - (date.hour < 19 ? 1 : 0), 24);
+  }
+
+  var openCount = countOpenDays(today);
   var todayDay = today.y === YEAR && today.m === 12 && today.d <= 24 ? today.d : null;
 
   function daysBetween(a, b) {
@@ -622,7 +625,7 @@
     var checkNewDay = function () {
       var now = nlToday();
       var changed = now.y !== loadedDate.y || now.m !== loadedDate.m || now.d !== loadedDate.d;
-      if (changed && sheet.hidden && document.visibilityState === "visible") location.reload();
+      if ((changed || countOpenDays(now) !== openCount) && sheet.hidden && document.visibilityState === "visible") location.reload();
     };
     setInterval(checkNewDay, 60000);
     document.addEventListener("visibilitychange", checkNewDay);
