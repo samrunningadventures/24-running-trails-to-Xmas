@@ -54,7 +54,7 @@ window.TRAILS = [
     day: 2,
     title: "Oisterwijkse Vennen en Bossen",
     location: "Oisterwijk",
-    coords: [51.5635, 5.1977],  51,5635, 5,1977
+    coords: [51.5635, 5.1977],
     parking: "Parkeerplaats bij bezoekerscentrum Groot Speijck (gratis parkeren)",
     parkingQuery: "Parkeerplaats Bezoekerscentrum Groot Speijck, Oisterwijk",
     parkingCoords: null, // optioneel, bijv. [52.24, 5.93]
