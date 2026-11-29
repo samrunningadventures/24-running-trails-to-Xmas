@@ -29,14 +29,14 @@ window.TRAILS_CONFIG = {
 window.TRAILS = [
   {
     day: 1,
-    title: "Paleispark Het Loo",
-    location: "Apeldoorn, Paleispark (Kroondomein) Het Loo",
-    coords: [52.2339, 5.9453],
-    parking: "Bosloo (gratis parkeren)",
-    parkingQuery: "Parkeerplaats Bosloo, Apeldoorn",
+    title: "Radio Kootwijk, Hoog Buurlo",
+    location: "Radio Kootwijk",
+    coords: [52.17839, 5.85618],
+    parking: "Parkeerplaats Hoog Buurlo (gratis parkeren)",
+    parkingQuery: "Parkeerplaats Hoog Buurlo, Apeldoorn",
     parkingCoords: null, // optioneel, bijv. [52.24, 5.93]
-    distance: "2 tot 12,5 km",
-    routes: "7 unieke routes, combineer ze voor nog meer plezier",
+    distance: "4,5 tot 12,5 km",
+    routes: "2 unieke routes, geel is 4,5km en rood 12,5km",
     suitableFor: ["Hardlopen", "Wandelen"],
     landscape: "forest", // forest | dunes | heath | river
     images: [
@@ -46,7 +46,7 @@ window.TRAILS = [
     ],
     intro: "Perfect voor hardlopen of wandelen 🙏",
     description: "",
-    hashtags: ["hardlopen", "running", "test", "trailrun", "paleisparkhetloo"],
+    hashtags: ["hardlopen", "running", "trail", "trailrun", "radiokootwijk"],
     instagramUrl: "https://www.instagram.com/reel/DUfuLEJiObz/",
   },
     
