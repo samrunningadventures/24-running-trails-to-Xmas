@@ -40,11 +40,11 @@ window.TRAILS = [
     suitableFor: ["Hardlopen", "Wandelen"],
     landscape: "forest", // forest | dunes | heath | river
     images: [
-      { src: "images/placeholder-1.svg", alt: "Voorbeeldfoto", caption: "Voorbeeld met onderschrift" },
-      "images/placeholder-2.svg",
-      "images/placeholder-3.svg",
+      { src: "images/Radiokootwijk.jpg", alt: "Radio Kootwijk", caption: "Schaapskooi" },
+      "images/Radiokootwijk2.jpg",
+      "images/Radiokootwijk3.jpg",
     ],
-    intro: "Perfect voor hardlopen of wandelen 🙏",
+    intro: "Perfecte plek voor hardlopen of wandelen 🙏",
     description: "",
     hashtags: ["hardlopen", "running", "trail", "trailrun", "radiokootwijk"],
     instagramUrl: "https://www.instagram.com/reel/DUfuLEJiObz/",
