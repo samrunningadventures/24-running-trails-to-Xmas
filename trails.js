@@ -49,6 +49,29 @@ window.TRAILS = [
     hashtags: ["hardlopen", "running", "trail", "trailrun", "radiokootwijk"],
     instagramUrl: "https://www.instagram.com/reel/DUfuLEJiObz/",
   },
-    
+
+  {
+    day: 2,
+    title: "Oisterwijkse Vennen en Bossen",
+    location: "Oisterwijk",
+    coords: [51.5635, 5.1977],  51,5635, 5,1977
+    parking: "Parkeerplaats bij bezoekerscentrum Groot Speijck (gratis parkeren)",
+    parkingQuery: "Parkeerplaats Bezoekerscentrum Groot Speijck, Oisterwijk",
+    parkingCoords: null, // optioneel, bijv. [52.24, 5.93]
+    distance: "1,5 tot 10 km",
+    routes: "Veel verschillende routes. Mijn favoriet is de 14-vennenroute, blauwe bordjes",
+    suitableFor: ["Hardlopen", "Wandelen"],
+    landscape: "forest", // forest | dunes | heath | river
+    images: [
+      { src: "images/Radiokootwijk.jpg", alt: "Radio Kootwijk", caption: "Schaapskooi" },
+      "images/Radiokootwijk2.jpg",
+      "images/Radiokootwijk3.jpg",
+    ],
+    intro: "Perfecte plek voor hardlopen of wandelen 🙏",
+    description: "",
+    hashtags: ["hardlopen", "running", "trail", "trailrun", "oisterwijksevennenenbossen"],
+    instagramUrl: "https://www.instagram.com/reel/DUfuLEJiObz/",
+  },
+  
   // Dag 2 t/m 24: hier toevoegen
 ];
