@@ -49,34 +49,6 @@ window.TRAILS = [
     hashtags: ["hardlopen", "running", "test", "trailrun", "paleisparkhetloo"],
     instagramUrl: "https://www.instagram.com/reel/DUfuLEJiObz/",
   },
-  {
-    day: 2,
-    title: "Loonse en Drunense Duinen",
-    location: "Noord-Brabant, Nationaal Park Loonse en Drunense Duinen",
-    coords: [51.6440, 5.0960],
-    parking: "",
-    distance: "",
-    routes: "",
-    suitableFor: ["Hardlopen", "Wandelen"],
-    landscape: "dunes",
-    images: ["images/placeholder-2.svg"],
-    intro: "",
-    hashtags: ["hardlopen", "trailrun", "loonseendrunenseduinen"],
-    instagramUrl: "",
-  },
-  {
-    day: 3,
-    title: "Nationaal Park De Maasduinen",
-    location: "Noord-Limburg, Nationaal Park De Maasduinen",
-    coords: [51.5600, 6.1000],
-    parking: "",
-    distance: "",
-    routes: "",
-    suitableFor: ["Hardlopen", "Wandelen"],
-    landscape: "heath",
-    intro: "",
-    hashtags: ["hardlopen", "trailrun", "maasduinen"],
-    instagramUrl: "",
-  },
-  // Dag 4 t/m 24: hier toevoegen
+    
+  // Dag 2 t/m 24: hier toevoegen
 ];
