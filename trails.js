@@ -95,6 +95,29 @@ window.TRAILS = [
     hashtags: ["hardlopen", "running", "trail", "trailrun", "bergenbos"],
     instagramUrl: "https://www.instagram.com/sam.runninggirl/",
   },
+
+   {
+    day: 4,
+    title: "Promenade de la Hoegne",
+    location: "Jalhay, Belgie",
+    coords: [50.50823, 5.96040],
+    parking: "Pont de belleheid, goed om te weten. Je rijdt door het water naar de parkeerplaats. Ongeveer 10cm diep",
+    parkingQuery: "Pont de Belleheid.",
+    parkingCoords: null, // optioneel, bijv. [52.24, 5.93]
+    distance: "11,5km",
+    routes: "Zie link in insta bio voor GPX 11,5km. Blauwe kruisjes is 8km",
+    suitableFor: ["Hardlopen", "Wandelen"],
+    landscape: "forest", // forest | dunes | heath | river
+    images: [
+      { src: "images/Bergenbos1.jpg", alt: "Stadpark Berg & Bos", caption: "Stadspark Berg & Bos" },
+      "images/Bergenbos2.jpg",
+      "images/Bergenbos3.jpg",
+    ],
+    intro: "Prachtige plek in de Ardennen in Belgie 🙏",
+    description: "",
+    hashtags: ["hardlopen", "running", "trail", "trailrun", "ardennen"],
+    instagramUrl: "https://www.instagram.com/sam.runninggirl/",
+  },
   
   // Dag 2 t/m 24: hier toevoegen
 ];
