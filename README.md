@@ -73,5 +73,8 @@ python3 -m http.server
 ```
 Ga daarna naar http://localhost:8000. Hosten kan bijvoorbeeld via GitHub Pages (Settings → Pages → branch kiezen).
 
+Bezoekersstatistieken lopen via Cloudflare Web Analytics (onderaan `index.html`). Dat werkt zonder
+cookies, dus een cookiebanner is niet nodig. De cijfers staan in het Cloudflare-dashboard onder Web Analytics.
+
 De kaart gebruikt de gratis tegels van OpenStreetMap. Dat mag voor een kleine site, zolang de
 bronvermelding zichtbaar blijft ([gebruiksregels](https://operations.osmfoundation.org/policies/tiles/)).
