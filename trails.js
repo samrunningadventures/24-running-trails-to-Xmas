@@ -63,7 +63,7 @@ window.TRAILS = [
     suitableFor: ["Hardlopen", "Wandelen"],
     landscape: "forest", // forest | dunes | heath | river
     images: [
-      { src: "images/Vennen1.jpg", alt: "Radio Kootwijk", caption: "Schaapskooi" },
+      { src: "images/Vennen1.jpg", alt: "Vennen", caption: "Oisterwijkse vennen en bossen" },
       "images/Vennen2.jpg",
       "images/Vennen3.jpg",
     ],
