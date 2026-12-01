@@ -63,9 +63,9 @@ window.TRAILS = [
     suitableFor: ["Hardlopen", "Wandelen"],
     landscape: "forest", // forest | dunes | heath | river
     images: [
-      { src: "images/vennen1.jpg", alt: "Radio Kootwijk", caption: "Schaapskooi" },
-      "images/vennen2.jpg",
-      "images/vennen3.jpg",
+      { src: "images/Vennen1.jpg", alt: "Radio Kootwijk", caption: "Schaapskooi" },
+      "images/Vennen2.jpg",
+      "images/Vennen3.jpg",
     ],
     intro: "Sprookje in Brabant, dat je wil ontdekken 🙏",
     description: "",
