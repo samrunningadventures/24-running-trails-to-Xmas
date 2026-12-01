@@ -63,11 +63,11 @@ window.TRAILS = [
     suitableFor: ["Hardlopen", "Wandelen"],
     landscape: "forest", // forest | dunes | heath | river
     images: [
-      { src: "images/Radiokootwijk.jpg", alt: "Radio Kootwijk", caption: "Schaapskooi" },
-      "images/Radiokootwijk2.jpg",
-      "images/Radiokootwijk3.jpg",
+      { src: "images/vennen1.jpg", alt: "Radio Kootwijk", caption: "Schaapskooi" },
+      "images/vennen2.jpg",
+      "images/vennen3.jpg",
     ],
-    intro: "Perfecte plek voor hardlopen of wandelen 🙏",
+    intro: "Sprookje in Brabant, dat je wil ontdekken 🙏",
     description: "",
     hashtags: ["hardlopen", "running", "trail", "trailrun", "oisterwijksevennenenbossen"],
     instagramUrl: "https://www.instagram.com/sam.runninggirl/",
@@ -86,11 +86,11 @@ window.TRAILS = [
     suitableFor: ["Hardlopen", "Wandelen"],
     landscape: "forest", // forest | dunes | heath | river
     images: [
-      { src: "images/Radiokootwijk.jpg", alt: "Radio Kootwijk", caption: "Schaapskooi" },
-      "images/Radiokootwijk2.jpg",
-      "images/Radiokootwijk3.jpg",
+      { src: "images/Bergenbos1.jpg", alt: "Stadpark Berg & Bos", caption: "Stadspark Berg & Bos" },
+      "images/Bergenbos2.jpg",
+      "images/Bergenbos3.jpg",
     ],
-    intro: "Perfecte plek voor hardlopen of wandelen 🙏",
+    intro: "Perfecte plek voor hardlopen of wandelen. En wie weet spot je een zwijntje 🙏",
     description: "",
     hashtags: ["hardlopen", "running", "trail", "trailrun", "bergenbos"],
     instagramUrl: "https://www.instagram.com/sam.runninggirl/",
