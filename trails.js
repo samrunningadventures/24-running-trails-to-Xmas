@@ -109,9 +109,9 @@ window.TRAILS = [
     suitableFor: ["Hardlopen", "Wandelen"],
     landscape: "forest", // forest | dunes | heath | river
     images: [
-      { src: "images/Bergenbos1.jpg", alt: "Stadpark Berg & Bos", caption: "Stadspark Berg & Bos" },
-      "images/Bergenbos2.jpg",
-      "images/Bergenbos3.jpg",
+      { src: "images/Prom1.jpg", alt: "Promenade de la Hoegne", caption: "Promenade de la Hoegne" },
+      "images/Prom2.jpg",
+      "images/Prom3.jpg",
     ],
     intro: "Prachtige plek in de Ardennen in Belgie 🙏",
     description: "",
