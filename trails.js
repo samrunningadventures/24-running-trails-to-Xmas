@@ -47,9 +47,8 @@ window.TRAILS = [
     intro: "Perfecte plek voor hardlopen of wandelen 🙏",
     description: "Bekijk de reel voor sfeerimpressie van de route",
     hashtags: ["hardlopen", "running", "trail", "trailrun", "radiokootwijk"],
-    instagramUrl: "https://www.instagram.com/sam.runninggirl/",
+    instagramUrl: "https://www.instagram.com/reel/Dgaku5fhycw/?lqvp=MXB0OHkxZ2hhYnJhMw==",
   },
-
   {
     day: 2,
     title: "Oisterwijkse Vennen en Bossen",
@@ -72,8 +71,7 @@ window.TRAILS = [
     hashtags: ["hardlopen", "running", "trail", "trailrun", "oisterwijksevennenenbossen"],
     instagramUrl: "https://www.instagram.com/sam.runninggirl/",
   },
-
-   {
+  {
     day: 3,
     title: "Stadpark Berg en Bos",
     location: "Apeldoorn",
@@ -95,8 +93,7 @@ window.TRAILS = [
     hashtags: ["hardlopen", "running", "trail", "trailrun", "bergenbos"],
     instagramUrl: "https://www.instagram.com/sam.runninggirl/",
   },
-
-   {
+  {
     day: 4,
     title: "Promenade de la Hoegne",
     location: "Jalhay, Belgie",
@@ -118,6 +115,6 @@ window.TRAILS = [
     hashtags: ["hardlopen", "running", "trail", "trailrun", "ardennen"],
     instagramUrl: "https://www.instagram.com/sam.runninggirl/",
   },
-  
-  // Dag 2 t/m 24: hier toevoegen
+
+  // Dagen t/m 24: hier toevoegen
 ];
