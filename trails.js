@@ -128,9 +128,9 @@ window.TRAILS = [
     suitableFor: ["Hardlopen", "Wandelen"],
     landscape: "forest", // forest | dunes | heath | river
     images: [
-      { src: "images/Bergenbos1.jpg", alt: "Stadpark Berg & Bos", caption: "Stadspark Berg & Bos" },
-      "images/Bergenbos2.jpg",
-      "images/Bergenbos3.jpg",
+      { src: "images/Deelerwoud1.jpg", alt: "Deelerwoud", caption: "Deelerwoud" },
+      "images/Deelerwoud2.jpg",
+      "images/Deelerwoud3.jpg",
     ],
     intro: "Schotse Hooglander en herten kom je hier regelmatig tegen 🙏",
     description: "",
@@ -138,5 +138,5 @@ window.TRAILS = [
     instagramUrl: "https://www.instagram.com/sam.runninggirl/",
   },
 
-  // Dagen 5 t/m 24: hier toevoegen
+  // Dagen 6 t/m 24: hier toevoegen
 ];
