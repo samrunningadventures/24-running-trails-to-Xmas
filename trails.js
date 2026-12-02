@@ -137,6 +137,27 @@ window.TRAILS = [
     hashtags: ["hardlopen", "running", "trail", "trailrun", "Deelerwoud"],
     instagramUrl: "https://www.instagram.com/sam.runninggirl/",
   },
-
-  // Dagen 6 t/m 24: hier toevoegen
+  {
+    day: 6,
+    title: "Reindersmeer Maasduinen",
+    location: "Well",
+    coords: [51.5745, 6.0863],
+    parking: "parkeerplaats bij Bezoekerscentrum De Maasduinen",
+    parkingQuery: "Bezoekerscentrum De Maasduinen",
+    parkingCoords: null, // optioneel, bijv. [52.24, 5.93]
+    distance: "5km",
+    routes: "Rondje meer met pontje is 5km. Anders 8km",
+    suitableFor: ["Hardlopen", "Wandelen"],
+    landscape: "forest", // forest | dunes | heath | river
+    images: [
+      { src: "images/Deelerwoud1.jpg", alt: "Reindersmeer", caption: "Reindersmeer" },
+      "images/Deelerwoud2.jpg",
+      "images/Deelerwoud3.jpg",
+    ],
+    intro: "Het pontje over is wel echt een must do 🙏",
+    description: "",
+    hashtags: ["hardlopen", "running", "trail", "trailrun", "Reindersmeer"],
+    instagramUrl: "https://www.instagram.com/sam.runninggirl/",
+  },
+  // Dagen 7 t/m 24: hier toevoegen
 ];
