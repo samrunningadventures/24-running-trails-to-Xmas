@@ -115,6 +115,28 @@ window.TRAILS = [
     hashtags: ["hardlopen", "running", "trail", "trailrun", "ardennen"],
     instagramUrl: "https://www.instagram.com/sam.runninggirl/",
   },
+  {
+    day: 5,
+    title: "Deelerwoud",
+    location: "Deelen",
+    coords: [52.06190, 5.89854],
+    parking: "Parkeerplaats Deelerwoud",
+    parkingQuery: "Parkeerplaats Deelerwoud",
+    parkingCoords: null, // optioneel, bijv. [52.24, 5.93]
+    distance: "8,5km",
+    routes: "Rode Deelerheid 6,5km & groene route Hartenhulberg 8,5km",
+    suitableFor: ["Hardlopen", "Wandelen"],
+    landscape: "forest", // forest | dunes | heath | river
+    images: [
+      { src: "images/Bergenbos1.jpg", alt: "Stadpark Berg & Bos", caption: "Stadspark Berg & Bos" },
+      "images/Bergenbos2.jpg",
+      "images/Bergenbos3.jpg",
+    ],
+    intro: "Schotse Hooglander en herten kom je hier regelmatig tegen 🙏",
+    description: "",
+    hashtags: ["hardlopen", "running", "trail", "trailrun", "Deelerwoud"],
+    instagramUrl: "https://www.instagram.com/sam.runninggirl/",
+  },
 
-  // Dagen t/m 24: hier toevoegen
+  // Dagen 5 t/m 24: hier toevoegen
 ];
