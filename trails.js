@@ -150,9 +150,9 @@ window.TRAILS = [
     suitableFor: ["Hardlopen", "Wandelen"],
     landscape: "forest", // forest | dunes | heath | river
     images: [
-      { src: "images/Deelerwoud1.jpg", alt: "Reindersmeer", caption: "Reindersmeer" },
-      "images/Deelerwoud2.jpg",
-      "images/Deelerwoud3.jpg",
+      { src: "images/Reindersmeer1.jpg", alt: "Reindersmeer", caption: "Reindersmeer" },
+      "images/Reindersmeer2.jpg",
+      "images/Reindersmeer3.jpg",
     ],
     intro: "Het pontje over is wel echt een must do 🙏",
     description: "",
