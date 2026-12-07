@@ -159,5 +159,27 @@ window.TRAILS = [
     hashtags: ["hardlopen", "running", "trail", "trailrun", "Reindersmeer"],
     instagramUrl: "https://www.instagram.com/sam.runninggirl/",
   },
-  // Dagen 7 t/m 24: hier toevoegen
+    {
+    day: 7,
+    title: "Paleispark het Loo",
+    location: "Apeldoorn",
+    coords: [52.2323, 5.9263],
+    parking: "parkeerplaats Bosloo Paleisppark",
+    parkingQuery: "Parkeerplaats Bosloo",
+    parkingCoords: null, // optioneel, bijv. [52.24, 5.93]
+    distance: "2km - 12,km",
+    routes: "Gele route is 2km, blauwe route 4,5km, rode route 7km, zwarte is 8,5km en wit is mijn favoriete van 12,5km",
+    suitableFor: ["Hardlopen", "Wandelen"],
+    landscape: "forest", // forest | dunes | heath | river
+    images: [
+      { src: "images/paleis1.jpg", alt: "Paleispark", caption: "Paleispark het Loo" },
+      "images/paleis2.jpg",
+      "images/paleis3.jpg",
+    ],
+    intro: "De hertenwijde wil je niet overslaan 🙏",
+    description: "",
+    hashtags: ["hardlopen", "running", "trail", "trailrun", "Paleispark"],
+    instagramUrl: "https://www.instagram.com/sam.runninggirl/",
+  },
+  // Dagen 8 t/m 24: hier toevoegen
 ];
