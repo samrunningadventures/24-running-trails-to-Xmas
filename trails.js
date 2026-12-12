@@ -37,7 +37,6 @@ window.TRAILS = [
     parkingCoords: null, // optioneel, bijv. [52.24, 5.93]
     distance: "4,5 tot 12,5 km",
     routes: "2 unieke routes, geel is 4,5km en rood 12,5km",
-    suitableFor: ["Hardlopen", "Wandelen"],
     landscape: "forest", // forest | dunes | heath | river
     images: [
       { src: "images/Radiokootwijk.jpg", alt: "Radio Kootwijk", caption: "Schaapskooi" },
@@ -46,7 +45,6 @@ window.TRAILS = [
     ],
     intro: "Perfecte plek voor hardlopen of wandelen 🙏",
     description: "Bekijk de reel voor sfeerimpressie van de route",
-    hashtags: ["hardlopen", "running", "trail", "trailrun", "radiokootwijk"],
     instagramUrl: "https://www.instagram.com/reel/Dgaku5fhycw/?lqvp=MXB0OHkxZ2hhYnJhMw==",
   },
   {
@@ -59,7 +57,6 @@ window.TRAILS = [
     parkingCoords: null, // optioneel, bijv. [52.24, 5.93]
     distance: "1,5 tot 10 km",
     routes: "Veel verschillende routes. Mijn favoriet is de 14-vennenroute, blauwe bordjes",
-    suitableFor: ["Hardlopen", "Wandelen"],
     landscape: "forest", // forest | dunes | heath | river
     images: [
       { src: "images/Vennen1.jpg", alt: "Vennen", caption: "Oisterwijkse vennen en bossen" },
@@ -68,7 +65,6 @@ window.TRAILS = [
     ],
     intro: "Sprookje in Brabant, dat je wil ontdekken 🙏",
     description: "",
-    hashtags: ["hardlopen", "running", "trail", "trailrun", "oisterwijksevennenenbossen"],
     instagramUrl: "https://www.instagram.com/sam.runninggirl/",
   },
   {
@@ -81,7 +77,6 @@ window.TRAILS = [
     parkingCoords: null, // optioneel, bijv. [52.24, 5.93]
     distance: "10km",
     routes: "Gele route is 10km",
-    suitableFor: ["Hardlopen", "Wandelen"],
     landscape: "forest", // forest | dunes | heath | river
     images: [
       { src: "images/Bergenbos1.jpg", alt: "Stadpark Berg & Bos", caption: "Stadspark Berg & Bos" },
@@ -90,7 +85,6 @@ window.TRAILS = [
     ],
     intro: "Perfecte plek voor hardlopen of wandelen. En wie weet spot je een zwijntje 🙏",
     description: "",
-    hashtags: ["hardlopen", "running", "trail", "trailrun", "bergenbos"],
     instagramUrl: "https://www.instagram.com/sam.runninggirl/",
   },
   {
@@ -103,7 +97,6 @@ window.TRAILS = [
     parkingCoords: null, // optioneel, bijv. [52.24, 5.93]
     distance: "11,5km",
     routes: "Zie link in insta bio voor GPX 11,5km. Blauwe kruisjes is 8km",
-    suitableFor: ["Hardlopen", "Wandelen"],
     landscape: "forest", // forest | dunes | heath | river
     images: [
       { src: "images/Prom1.jpg", alt: "Promenade de la Hoegne", caption: "Promenade de la Hoegne" },
@@ -112,7 +105,6 @@ window.TRAILS = [
     ],
     intro: "Prachtige plek in de Ardennen in Belgie 🙏",
     description: "",
-    hashtags: ["hardlopen", "running", "trail", "trailrun", "ardennen"],
     instagramUrl: "https://www.instagram.com/sam.runninggirl/",
   },
   {
@@ -125,7 +117,6 @@ window.TRAILS = [
     parkingCoords: null, // optioneel, bijv. [52.24, 5.93]
     distance: "8,5km",
     routes: "Rode Deelerheid 6,5km & groene route Hartenhulberg 8,5km",
-    suitableFor: ["Hardlopen", "Wandelen"],
     landscape: "forest", // forest | dunes | heath | river
     images: [
       { src: "images/Deelerwoud1.jpg", alt: "Deelerwoud", caption: "Deelerwoud" },
@@ -134,7 +125,6 @@ window.TRAILS = [
     ],
     intro: "Schotse Hooglander en herten kom je hier regelmatig tegen 🙏",
     description: "",
-    hashtags: ["hardlopen", "running", "trail", "trailrun", "Deelerwoud"],
     instagramUrl: "https://www.instagram.com/sam.runninggirl/",
   },
   {
@@ -147,7 +137,6 @@ window.TRAILS = [
     parkingCoords: null, // optioneel, bijv. [52.24, 5.93]
     distance: "5km",
     routes: "Rondje meer met pontje is 5km. Anders 8km",
-    suitableFor: ["Hardlopen", "Wandelen"],
     landscape: "forest", // forest | dunes | heath | river
     images: [
       { src: "images/Reindersmeer1.jpg", alt: "Reindersmeer", caption: "Reindersmeer" },
@@ -156,10 +145,9 @@ window.TRAILS = [
     ],
     intro: "Het pontje over is wel echt een must do 🙏",
     description: "",
-    hashtags: ["hardlopen", "running", "trail", "trailrun", "Reindersmeer"],
     instagramUrl: "https://www.instagram.com/sam.runninggirl/",
   },
-    {
+  {
     day: 7,
     title: "Paleispark het Loo",
     location: "Apeldoorn",
@@ -169,19 +157,17 @@ window.TRAILS = [
     parkingCoords: null, // optioneel, bijv. [52.24, 5.93]
     distance: "2km - 12,km",
     routes: "Gele route is 2km, blauwe route 4,5km, rode route 7km, zwarte is 8,5km en wit is mijn favoriete van 12,5km",
-    suitableFor: ["Hardlopen", "Wandelen"],
     landscape: "forest", // forest | dunes | heath | river
     images: [
-      { src: "images/paleis1.jpg", alt: "Paleispark", caption: "Paleispark het Loo" },
-      "images/paleis2.jpg",
-      "images/paleis3.jpg",
+      { src: "images/Paleis1.jpg", alt: "Paleispark", caption: "Paleispark het Loo" },
+      "images/Paleis2.jpg",
+      "images/Paleis3.jpg",
     ],
     intro: "De hertenwijde wil je niet overslaan 🙏",
     description: "",
-    hashtags: ["hardlopen", "running", "trail", "trailrun", "Paleispark"],
     instagramUrl: "https://www.instagram.com/sam.runninggirl/",
   },
-    {
+  {
     day: 8,
     title: "Meijendel",
     location: "Wassenaar",
@@ -191,7 +177,6 @@ window.TRAILS = [
     parkingCoords: null, // optioneel, bijv. [52.24, 5.93]
     distance: "4,5km - 15,km",
     routes: "4,5km vanaf bezoekerscentrum de Tapuit. 3,2 Eikenroute of lange ronde van 15,5km  door het duingebied",
-    suitableFor: ["Hardlopen", "Wandelen"],
     landscape: "forest", // forest | dunes | heath | river
     images: [
       { src: "images/paleis1.jpg", alt: "Meijendel", caption: "Meijendel" },
@@ -200,20 +185,18 @@ window.TRAILS = [
     ],
     intro: "Zand en duinen🙏",
     description: "",
-    hashtags: ["hardlopen", "running", "trail", "trailrun", "Meijendel"],
     instagramUrl: "https://www.instagram.com/sam.runninggirl/",
   },
-      {
+  {
     day: 9,
     title: "Het Leesten",
     location: "Ugchelen",
-    coords: [52.1848178, 5.933306], 
+    coords: [52.1848178, 5.933306],
     parking: "Informatiecentrum het Leesten",
     parkingQuery: "Informatiecentrum Het Leesten",
     parkingCoords: null, // optioneel, bijv. [52.24, 5.93]
     distance: "4,5 en 5,5 km",
     routes: "Paarse route is 5,5km en rode route 4,5km",
-    suitableFor: ["Hardlopen", "Wandelen"],
     landscape: "forest", // forest | dunes | heath | river
     images: [
       { src: "images/paleis1.jpg", alt: "Het Leesten", caption: "Het Leesten" },
@@ -222,10 +205,9 @@ window.TRAILS = [
     ],
     intro: "Prachtige heide en grote kans op wild spotten in de ochtend 🙏",
     description: "",
-    hashtags: ["hardlopen", "running", "trail", "trailrun", "Hetleesten"],
     instagramUrl: "https://www.instagram.com/sam.runninggirl/",
   },
-      {
+  {
     day: 10,
     title: "Herperduin",
     location: "Herpen",
@@ -235,7 +217,6 @@ window.TRAILS = [
     parkingCoords: null, // optioneel, bijv. [52.24, 5.93]
     distance: "5km",
     routes: "5km knooppunten route, 9,6km rondwandeling herperduin",
-    suitableFor: ["Hardlopen", "Wandelen"],
     landscape: "forest", // forest | dunes | heath | river
     images: [
       { src: "images/paleis1.jpg", alt: "Herperduin", caption: "Herperduin" },
@@ -244,10 +225,9 @@ window.TRAILS = [
     ],
     intro: "Uitkijktoren en duinen zonder zand 🙏",
     description: "",
-    hashtags: ["hardlopen", "running", "trail", "trailrun", "Herperduin"],
     instagramUrl: "https://www.instagram.com/sam.runninggirl/",
   },
-      {
+  {
     day: 11,
     title: "Watervallen van Coo",
     location: "Coo",
@@ -257,7 +237,6 @@ window.TRAILS = [
     parkingCoords: null, // optioneel, bijv. [52.24, 5.93]
     distance: "3km-10km",
     routes: "Bekijk de routes bij het bezoekerscentrum. ",
-    suitableFor: ["Hardlopen", "Wandelen"],
     landscape: "forest", // forest | dunes | heath | river
     images: [
       { src: "images/paleis1.jpg", alt: "Watervallen van Coo", caption: "Watervallen van Coo" },
@@ -266,10 +245,9 @@ window.TRAILS = [
     ],
     intro: "Watervallen van Coo 🙏",
     description: "",
-    hashtags: ["hardlopen", "running", "trail", "trailrun", "Coo"],
     instagramUrl: "https://www.instagram.com/sam.runninggirl/",
   },
-      {
+  {
     day: 12,
     title: "Loenermark",
     location: "Loenen",
@@ -279,7 +257,6 @@ window.TRAILS = [
     parkingCoords: null, // optioneel, bijv. [52.24, 5.93]
     distance: "5km - 13,5km",
     routes: "Gele zwerfkijen route is 13,5km de witte route is 7km ",
-    suitableFor: ["Hardlopen", "Wandelen"],
     landscape: "forest", // forest | dunes | heath | river
     images: [
       { src: "images/paleis1.jpg", alt: "Loenermark", caption: "Loenermark" },
@@ -288,9 +265,8 @@ window.TRAILS = [
     ],
     intro: "Prachtige heide 🙏",
     description: "",
-    hashtags: ["hardlopen", "running", "trail", "trailrun", "Loenermark"],
     instagramUrl: "https://www.instagram.com/sam.runninggirl/",
   },
-  
+
   // Dagen 13 t/m 24: hier toevoegen
 ];

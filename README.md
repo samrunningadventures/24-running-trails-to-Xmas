@@ -20,7 +20,7 @@ met alle info over de trail en een link naar de Instagram-reel.
 ## Een nieuwe dag toevoegen
 1. Open `trails.js`.
 2. Kopieer het blok van dag 1 en plak het onderaan de lijst (vóór `];`).
-3. Pas `day`, `title`, `location`, `coords`, `parking`, `distance`, `routes`, `intro`, `hashtags` en `instagramUrl` aan.
+3. Pas `day`, `title`, `location`, `coords`, `parking`, `distance`, `routes`, `intro` en `instagramUrl` aan.
    - **Coördinaten:** zoek de plek op in Google Maps, klik met rechts op het startpunt en klik op de getallen om ze te kopiëren.
    - **Instagram-link:** zonder `?hvrq=...` of `?igsh=...` erachter.
    - **Landschap:** `forest`, `dunes`, `heath` of `river` (bepaalt de illustratie).

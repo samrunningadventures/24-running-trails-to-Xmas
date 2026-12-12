@@ -528,15 +528,6 @@
       "</ul>" +
       (has(t.description) ? '<p class="sheet-desc">' + esc(t.description) + "</p>" : "");
 
-    if (has(t.suitableFor)) {
-      html += '<div class="tag-group"><span class="tag-group-label">Geschikt voor</span><ul class="tags">' +
-        t.suitableFor.map(function (s) { return '<li class="tag tag-solid">' + esc(s) + "</li>"; }).join("") + "</ul></div>";
-    }
-    if (has(t.hashtags)) {
-      html += '<div class="tag-group"><span class="tag-group-label">Hashtags</span><ul class="tags">' +
-        t.hashtags.map(function (s) { return '<li class="tag">#' + esc(String(s).replace(/^#/, "")) + "</li>"; }).join("") + "</ul></div>";
-    }
-
     html += '<div class="sheet-actions">' +
       (has(t.instagramUrl)
         ? '<a class="btn btn-primary" href="' + esc(t.instagramUrl) + '" target="_blank" rel="noopener">' + IG + "Bekijk de reel op Instagram</a>"
