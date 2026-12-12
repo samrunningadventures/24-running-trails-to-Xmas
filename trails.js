@@ -273,7 +273,7 @@ window.TRAILS = [
     day: 12,
     title: "Loenermark",
     location: "Loenen",
-    coords: [52.1006322, 5.9956028
+    coords: [52.1006322, 5.9956028],
     parking: "Schaapskooi Loenermark",
     parkingQuery: "Schaapskooi Loenermark",
     parkingCoords: null, // optioneel, bijv. [52.24, 5.93]
