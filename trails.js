@@ -65,7 +65,7 @@ window.TRAILS = [
     ],
     intro: "Sprookje in Brabant, dat je wil ontdekken 🙏",
     description: "",
-    instagramUrl: "https://www.instagram.com/sam.runninggirl/",
+    instagramUrl: "https://www.instagram.com/reels/DgdJkuUh-T9/",
   },
   {
     day: 3,
@@ -85,7 +85,7 @@ window.TRAILS = [
     ],
     intro: "Perfecte plek voor hardlopen of wandelen. En wie weet spot je een zwijntje 🙏",
     description: "",
-    instagramUrl: "https://www.instagram.com/sam.runninggirl/",
+    instagramUrl: "https://www.instagram.com/reels/DgfuXvghPQa/",
   },
   {
     day: 4,
@@ -125,7 +125,7 @@ window.TRAILS = [
     ],
     intro: "Schotse Hooglander en herten kom je hier regelmatig tegen 🙏",
     description: "",
-    instagramUrl: "https://www.instagram.com/sam.runninggirl/",
+    instagramUrl: "https://www.instagram.com/reels/Dgk37JcBTWv/",
   },
   {
     day: 6,
@@ -145,7 +145,7 @@ window.TRAILS = [
     ],
     intro: "Het pontje over is wel echt een must do 🙏",
     description: "",
-    instagramUrl: "https://www.instagram.com/sam.runninggirl/",
+    instagramUrl: "https://www.instagram.com/reels/DgncwKjh_65/",
   },
   {
     day: 7,
@@ -165,7 +165,7 @@ window.TRAILS = [
     ],
     intro: "De hertenwijde wil je niet overslaan 🙏",
     description: "",
-    instagramUrl: "https://www.instagram.com/sam.runninggirl/",
+    instagramUrl: "https://www.instagram.com/reels/DgqBhCmBzZj/",
   },
   {
     day: 8,
@@ -179,13 +179,13 @@ window.TRAILS = [
     routes: "4,5km vanaf bezoekerscentrum de Tapuit. 3,2 Eikenroute of lange ronde van 15,5km  door het duingebied",
     landscape: "forest", // forest | dunes | heath | river
     images: [
-      { src: "images/paleis1.jpg", alt: "Meijendel", caption: "Meijendel" },
-      "images/paleis2.jpg",
-      "images/paleis3.jpg",
+      "images/todo.jpg",
+      "images/todo.jpg",
+      "images/todo.jpg",
     ],
     intro: "Zand en duinen🙏",
     description: "",
-    instagramUrl: "https://www.instagram.com/sam.runninggirl/",
+    instagramUrl: "https://www.instagram.com/reels/DgsmRByB2na/",
   },
   {
     day: 9,
@@ -199,13 +199,13 @@ window.TRAILS = [
     routes: "Paarse route is 5,5km en rode route 4,5km",
     landscape: "forest", // forest | dunes | heath | river
     images: [
-      { src: "images/paleis1.jpg", alt: "Het Leesten", caption: "Het Leesten" },
-      "images/paleis2.jpg",
-      "images/paleis3.jpg",
+      "images/todo.jpg",
+      "images/todo.jpg",
+      "images/todo.jpg",
     ],
     intro: "Prachtige heide en grote kans op wild spotten in de ochtend 🙏",
     description: "",
-    instagramUrl: "https://www.instagram.com/sam.runninggirl/",
+    instagramUrl: "https://www.instagram.com/reels/DgvLFYqBfKF/",
   },
   {
     day: 10,
@@ -219,13 +219,13 @@ window.TRAILS = [
     routes: "5km knooppunten route, 9,6km rondwandeling herperduin",
     landscape: "forest", // forest | dunes | heath | river
     images: [
-      { src: "images/paleis1.jpg", alt: "Herperduin", caption: "Herperduin" },
-      "images/paleis2.jpg",
-      "images/paleis3.jpg",
+      "images/todo.jpg",
+      "images/todo.jpg",
+      "images/todo.jpg",
     ],
     intro: "Uitkijktoren en duinen zonder zand 🙏",
     description: "",
-    instagramUrl: "https://www.instagram.com/sam.runninggirl/",
+    instagramUrl: "https://www.instagram.com/reels/Dgxv6heB8NM/",
   },
   {
     day: 11,
@@ -239,13 +239,13 @@ window.TRAILS = [
     routes: "Bekijk de routes bij het bezoekerscentrum. ",
     landscape: "forest", // forest | dunes | heath | river
     images: [
-      { src: "images/paleis1.jpg", alt: "Watervallen van Coo", caption: "Watervallen van Coo" },
-      "images/paleis2.jpg",
-      "images/paleis3.jpg",
+      "images/todo.jpg",
+      "images/todo.jpg",
+      "images/todo.jpg",
     ],
     intro: "Watervallen van Coo 🙏",
     description: "",
-    instagramUrl: "https://www.instagram.com/sam.runninggirl/",
+    instagramUrl: "https://www.instagram.com/reels/Dg0UtuJBLvw/",
   },
   {
     day: 12,
@@ -259,19 +259,19 @@ window.TRAILS = [
     routes: "Gele zwerfkijen route is 13,5km de witte route is 7km ",
     landscape: "forest", // forest | dunes | heath | river
     images: [
-      { src: "images/paleis1.jpg", alt: "Loenermark", caption: "Loenermark" },
-      "images/paleis2.jpg",
-      "images/paleis3.jpg",
+      "images/dag12.JPG.jpeg",
+      "images/dag12-2.PNG",
+      "images/dag12-3.PNG",
     ],
     intro: "Prachtige heide 🙏",
     description: "",
-    instagramUrl: "https://www.instagram.com/sam.runninggirl/",
+    instagramUrl: "https://www.instagram.com/reels/Dg25eNOhiJI/",
   },
- {
+  {
     day: 13,
     title: "W7 Mullerthal",
     location: "Mullterhal",
-    coords: [49.789551, 6.305213
+    coords: [49.789551, 6.305213],
     parking: "Touristcenter Heringer Millen",
     parkingQuery: "Touristcenter Heringer Millen",
     parkingCoords: null, // optioneel, bijv. [52.24, 5.93]
@@ -279,19 +279,19 @@ window.TRAILS = [
     routes: "Lokale wandelroute W7 is 10,2km en ongeveer 240 hoogtemeters",
     landscape: "forest", // forest | dunes | heath | river
     images: [
-      { src: "images/paleis1.jpg", alt: "Mullerthal", caption: "Mullterthal" },
-      "images/paleis2.jpg",
-      "images/paleis3.jpg",
+      "images/todo.jpg",
+      "images/todo.jpg",
+      "images/todo.jpg",
     ],
     intro: "Ga vroeg de Schiessentumpel is de populairste plek van de regio en in de middag is het daar behoorlijk druk 🙏",
     description: "",
-    instagramUrl: "https://www.instagram.com/sam.runninggirl/",
+    instagramUrl: "https://www.instagram.com/reels/Dg5eNwMh6nj/",
   },
-   {
+  {
     day: 14,
     title: "Recreatieplas Zeumeren",
     location: "Zeumeren",
-    coords: [52.174835, 5.623376]
+    coords: [52.174835, 5.623376],
     parking: "Recreatiegebied Zeumeren",
     parkingQuery: "Recreatiegebied Zeumeren",
     parkingCoords: null, // optioneel, bijv. [52.24, 5.93]
@@ -299,19 +299,19 @@ window.TRAILS = [
     routes: "Hardlooproute van 3,5km rondom het meer. Rondje voorthuizen is 15,4km",
     landscape: "forest", // forest | dunes | heath | river
     images: [
-      { src: "images/paleis1.jpg", alt: "Recreatiegebied Zeumeren", caption: "Recreatiegebied Zeumeren" },
-      "images/paleis2.jpg",
-      "images/paleis3.jpg",
+      "images/todo.jpg",
+      "images/todo.jpg",
+      "images/todo.jpg",
     ],
     intro: "Combineer met een run en dip. Winter of zomer het kan allemaal🙏",
     description: "",
-    instagramUrl: "https://www.instagram.com/sam.runninggirl/",
+    instagramUrl: "https://www.instagram.com/reels/Dg8DHg0hMS7/",
   },
   {
     day: 15,
     title: "Overasseltse en hatertse Vennen",
     location: "Overasselt",
-    coords: [51.7948204, 5.7997508]
+    coords: [51.7948204, 5.7997508],
     parking: "De diervoort",
     parkingQuery: "De diervoort",
     parkingCoords: null, // optioneel, bijv. [52.24, 5.93]
@@ -319,19 +319,19 @@ window.TRAILS = [
     routes: "Rode roude van 3,5km en gele route van 6,5km",
     landscape: "forest", // forest | dunes | heath | river
     images: [
-      { src: "images/paleis1.jpg", alt: "Overasseltse en Hatertse vennen", caption: "Overasseltse en Hatertse vennen" },
-      "images/paleis2.jpg",
-      "images/paleis3.jpg",
+      "images/dag15.JPG.jpeg",
+      "images/dag15-2.PNG",
+      "images/dag15-3.PNG",
     ],
     intro: "Plan je run zodat je eindigt als de landwinkel open is. Dan kun je bij De Diervoort koeien aaien en zelfgemaakte kaas scoren🙏",
     description: "",
-    instagramUrl: "https://www.instagram.com/sam.runninggirl/",
+    instagramUrl: "https://www.instagram.com/reels/Dg-nzxrBT9w/",
   },
-    {
+  {
     day: 16,
     title: "Ugcheler Markepad Klompenpad",
     location: "Ugchelen",
-    coords: [52.1848178, 5.933306]
+    coords: [52.1848178, 5.933306],
     parking: "Bospaviljoen 't Leesten",
     parkingQuery: "Bospaviljoen 't Leesten",
     parkingCoords: null, // optioneel, bijv. [52.24, 5.93]
@@ -339,19 +339,19 @@ window.TRAILS = [
     routes: "Klompenpad van 11km. In te korten naar 9,5km",
     landscape: "forest", // forest | dunes | heath | river
     images: [
-      { src: "images/paleis1.jpg", alt: "Ugcheler Markepad", caption: "Ugcheler Markepad" },
-      "images/paleis2.jpg",
-      "images/paleis3.jpg",
+      "images/todo.jpg",
+      "images/todo.jpg",
+      "images/todo.jpg",
     ],
     intro: "In de sprengen leeft de beekprik, een zeldzaam visje. Kom in het voorjaar terug, dan kun je soms zien paaien🙏",
     description: "",
-    instagramUrl: "https://www.instagram.com/sam.runninggirl/",
+    instagramUrl: "https://www.instagram.com/reels/DhBMqLTB0uq/",
   },
-      {
+  {
     day: 17,
     title: "Meer van Nisramont",
     location: "Lac de Nisramont",
-    coords: [50.1443, 5.6692]
+    coords: [50.1443, 5.6692],
     parking: "Barrage de Nisramont",
     parkingQuery: "Barrage de Nisramont",
     parkingCoords: null, // optioneel, bijv. [52.24, 5.93]
@@ -359,19 +359,19 @@ window.TRAILS = [
     routes: "14km lang het meer van Nisramont en de ourthe. Volg de rode ruit",
     landscape: "forest", // forest | dunes | heath | river
     images: [
-      { src: "images/paleis1.jpg", alt: "Lac de Nisramont", caption: "Lac de Nisramont" },
-      "images/paleis2.jpg",
-      "images/paleis3.jpg",
+      "images/todo.jpg",
+      "images/todo.jpg",
+      "images/todo.jpg",
     ],
     intro: "Je hebt hier weinig bereik met je telefoon, goed op letten. En neem voldoende eten en drinken mee. Je komt niks tegen onderweg🙏",
     description: "",
-    instagramUrl: "https://www.instagram.com/sam.runninggirl/",
+    instagramUrl: "https://www.instagram.com/reels/DhDxdn4BMUk/",
   },
-        {
+  {
     day: 18,
     title: "N70 Berg en Dal",
     location: "Berg en Dal",
-    coords: [51.8157, 5.9437]
+    coords: [51.8157, 5.9437],
     parking: "Parkeerplaats De Holderurn",
     parkingQuery: "Parkeerplaats de Holderurn",
     parkingCoords: null, // optioneel, bijv. [52.24, 5.93]
@@ -379,19 +379,19 @@ window.TRAILS = [
     routes: "14,2km en 375 hoogtemeters. Volg de groene paaltjes",
     landscape: "forest", // forest | dunes | heath | river
     images: [
-      { src: "images/paleis1.jpg", alt: "N70 natuurroute", caption: "N70 natuurroute" },
-      "images/paleis2.jpg",
-      "images/paleis3.jpg",
+      "images/dag18.PNG",
+      "images/dag18-2.PNG",
+      "images/dag18-3.PNG",
     ],
     intro: "De N70 is enorm populair bij runners en wandelaars. In het weekend kan het er best druk zijn🙏",
     description: "",
-    instagramUrl: "https://www.instagram.com/sam.runninggirl/",
+    instagramUrl: "https://www.instagram.com/reels/DhGWOmGhoe_/",
   },
-        {
+  {
     day: 19,
     title: "Vertical track Coo",
     location: "Coo",
-    coords: [50.39102, 5.87359]
+    coords: [50.39102, 5.87359],
     parking: "parkeerplaats Petit-coo",
     parkingQuery: "parkeerplaats Petit-coo",
     parkingCoords: null, // optioneel, bijv. [52.24, 5.93]
@@ -399,13 +399,13 @@ window.TRAILS = [
     routes: "1,2km en 265 hoogtemeters. Stijging van 22% gemiddeld",
     landscape: "forest", // forest | dunes | heath | river
     images: [
-      { src: "images/paleis1.jpg", alt: "Vertical track Coo", caption: "Vertical track Coo" },
-      "images/paleis2.jpg",
-      "images/paleis3.jpg",
+      "images/todo.jpg",
+      "images/todo.jpg",
+      "images/todo.jpg",
     ],
     intro: "Goed om te weten, let op bij het oversteken naar het start punt🙏",
     description: "",
-    instagramUrl: "https://www.instagram.com/sam.runninggirl/",
+    instagramUrl: "https://www.instagram.com/reels/DhI_MHqTL2X/",
   },
   // Dagen 20 t/m 24: hier toevoegen. Check foto's elke dag. & Link naar juiste instagram reel.
 ];
