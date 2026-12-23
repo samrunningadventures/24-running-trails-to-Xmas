@@ -218,9 +218,9 @@ window.TRAILS = [
     routes: "5km knooppunten route, 9,6km rondwandeling herperduin",
     landscape: "forest", // forest | dunes | heath | river
     images: [
-      "images/todo.jpg",
-      "images/todo.jpg",
-      "images/todo.jpg",
+      "images/d10.PNG",
+      "images/d10-2.PNG",
+      "images/d10-3.PNG",
     ],
     intro: "Uitkijktoren en duinen zonder zand 🙏",
     description: "",
@@ -238,9 +238,9 @@ window.TRAILS = [
     routes: "Bekijk de routes bij het bezoekerscentrum. ",
     landscape: "forest", // forest | dunes | heath | river
     images: [
-      "images/todo.jpg",
-      "images/todo.jpg",
-      "images/todo.jpg",
+      "images/d11.jpeg",
+      "images/d11-2.PNG",
+      "images/d11-3.jpeg",
     ],
     intro: "Watervallen van Coo 🙏",
     description: "",
@@ -278,9 +278,9 @@ window.TRAILS = [
     routes: "Lokale wandelroute W7 is 10,2km en ongeveer 240 hoogtemeters",
     landscape: "forest", // forest | dunes | heath | river
     images: [
-      "images/todo.jpg",
-      "images/todo.jpg",
-      "images/todo.jpg",
+      "images/d13.PNG",
+      "images/d13-2.PNG",
+      "images/d13-3.jpeg",
     ],
     intro: "Ga vroeg de Schiessentumpel is de populairste plek van de regio en in de middag is het daar behoorlijk druk 🙏",
     description: "",
@@ -298,9 +298,8 @@ window.TRAILS = [
     routes: "Hardlooproute van 3,5km rondom het meer. Rondje voorthuizen is 15,4km",
     landscape: "forest", // forest | dunes | heath | river
     images: [
-      "images/todo.jpg",
-      "images/todo.jpg",
-      "images/todo.jpg",
+      "images/dag14.PNG",
+      "images/dag14-2.PNG"
     ],
     intro: "Combineer met een run en dip. Winter of zomer het kan allemaal🙏",
     description: "",
@@ -338,9 +337,9 @@ window.TRAILS = [
     routes: "Klompenpad van 11km. In te korten naar 9,5km",
     landscape: "forest", // forest | dunes | heath | river
     images: [
-      "images/todo.jpg",
-      "images/todo.jpg",
-      "images/todo.jpg",
+      "images/d16.PNG",
+      "images/d16-2.PNG",
+      "images/d16-3.PNG",
     ],
     intro: "In de sprengen leeft de beekprik, een zeldzaam visje. Kom in het voorjaar terug, dan kun je soms zien paaien🙏",
     description: "",
@@ -358,9 +357,9 @@ window.TRAILS = [
     routes: "14km lang het meer van Nisramont en de ourthe. Volg de rode ruit",
     landscape: "forest", // forest | dunes | heath | river
     images: [
-      "images/todo.jpg",
-      "images/todo.jpg",
-      "images/todo.jpg",
+      "images/dag17.PNG",
+      "images/dag17-2.PNG",
+      "images/dag17-3.jpeg",
     ],
     intro: "Je hebt hier weinig bereik met je telefoon, goed op letten. En neem voldoende eten en drinken mee. Je komt niks tegen onderweg🙏",
     description: "",
@@ -398,9 +397,8 @@ window.TRAILS = [
     routes: "1,2km en 265 hoogtemeters. Stijging van 22% gemiddeld",
     landscape: "forest", // forest | dunes | heath | river
     images: [
-      "images/todo.jpg",
-      "images/todo.jpg",
-      "images/todo.jpg",
+      "images/dag19.PNG",
+      "images/dag19-1.PNG"
     ],
     intro: "Goed om te weten, let op bij het oversteken naar het start punt🙏",
     description: "",
