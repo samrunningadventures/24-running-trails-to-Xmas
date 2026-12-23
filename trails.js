@@ -105,7 +105,7 @@ window.TRAILS = [
     ],
     intro: "Prachtige plek in de Ardennen in Belgie 🙏",
     description: "",
-    instagramUrl: "https://www.instagram.com/sam.runninggirl/",
+    instagramUrl: "https://www.instagram.com/reels/DgiTDwABsMb/",
   },
   {
     day: 5,
@@ -179,9 +179,9 @@ window.TRAILS = [
     routes: "4,5km vanaf bezoekerscentrum de Tapuit. 3,2 Eikenroute of lange ronde van 15,5km  door het duingebied",
     landscape: "forest", // forest | dunes | heath | river
     images: [
-      "images/todo.jpg",
-      "images/todo.jpg",
-      "images/todo.jpg",
+      "images/dag8.jpeg",
+      "images/dag8-2.jpeg",
+      "images/dag8-3.jpeg"
     ],
     intro: "Zand en duinen🙏",
     description: "",
@@ -199,9 +199,8 @@ window.TRAILS = [
     routes: "Paarse route is 5,5km en rode route 4,5km",
     landscape: "forest", // forest | dunes | heath | river
     images: [
-      "images/todo.jpg",
-      "images/todo.jpg",
-      "images/todo.jpg",
+      "images/dag9.PNG",
+      "images/dag9-2.PNG"
     ],
     intro: "Prachtige heide en grote kans op wild spotten in de ochtend 🙏",
     description: "",
