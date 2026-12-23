@@ -267,6 +267,145 @@ window.TRAILS = [
     description: "",
     instagramUrl: "https://www.instagram.com/sam.runninggirl/",
   },
-
-  // Dagen 13 t/m 24: hier toevoegen
+ {
+    day: 13,
+    title: "W7 Mullerthal",
+    location: "Mullterhal",
+    coords: [49.789551, 6.305213
+    parking: "Touristcenter Heringer Millen",
+    parkingQuery: "Touristcenter Heringer Millen",
+    parkingCoords: null, // optioneel, bijv. [52.24, 5.93]
+    distance: "10km",
+    routes: "Lokale wandelroute W7 is 10,2km en ongeveer 240 hoogtemeters",
+    landscape: "forest", // forest | dunes | heath | river
+    images: [
+      { src: "images/paleis1.jpg", alt: "Mullerthal", caption: "Mullterthal" },
+      "images/paleis2.jpg",
+      "images/paleis3.jpg",
+    ],
+    intro: "Ga vroeg de Schiessentumpel is de populairste plek van de regio en in de middag is het daar behoorlijk druk 🙏",
+    description: "",
+    instagramUrl: "https://www.instagram.com/sam.runninggirl/",
+  },
+   {
+    day: 14,
+    title: "Recreatieplas Zeumeren",
+    location: "Zeumeren",
+    coords: [52.174835, 5.623376]
+    parking: "Recreatiegebied Zeumeren",
+    parkingQuery: "Recreatiegebied Zeumeren",
+    parkingCoords: null, // optioneel, bijv. [52.24, 5.93]
+    distance: "3,5km",
+    routes: "Hardlooproute van 3,5km rondom het meer. Rondje voorthuizen is 15,4km",
+    landscape: "forest", // forest | dunes | heath | river
+    images: [
+      { src: "images/paleis1.jpg", alt: "Recreatiegebied Zeumeren", caption: "Recreatiegebied Zeumeren" },
+      "images/paleis2.jpg",
+      "images/paleis3.jpg",
+    ],
+    intro: "Combineer met een run en dip. Winter of zomer het kan allemaal🙏",
+    description: "",
+    instagramUrl: "https://www.instagram.com/sam.runninggirl/",
+  },
+  {
+    day: 15,
+    title: "Overasseltse en hatertse Vennen",
+    location: "Overasselt",
+    coords: [51.7948204, 5.7997508]
+    parking: "De diervoort",
+    parkingQuery: "De diervoort",
+    parkingCoords: null, // optioneel, bijv. [52.24, 5.93]
+    distance: "3,5km en 6,5km",
+    routes: "Rode roude van 3,5km en gele route van 6,5km",
+    landscape: "forest", // forest | dunes | heath | river
+    images: [
+      { src: "images/paleis1.jpg", alt: "Overasseltse en Hatertse vennen", caption: "Overasseltse en Hatertse vennen" },
+      "images/paleis2.jpg",
+      "images/paleis3.jpg",
+    ],
+    intro: "Plan je run zodat je eindigt als de landwinkel open is. Dan kun je bij De Diervoort koeien aaien en zelfgemaakte kaas scoren🙏",
+    description: "",
+    instagramUrl: "https://www.instagram.com/sam.runninggirl/",
+  },
+    {
+    day: 16,
+    title: "Ugcheler Markepad Klompenpad",
+    location: "Ugchelen",
+    coords: [52.1848178, 5.933306]
+    parking: "Bospaviljoen 't Leesten",
+    parkingQuery: "Bospaviljoen 't Leesten''",
+    parkingCoords: null, // optioneel, bijv. [52.24, 5.93]
+    distance: "11km",
+    routes: "Klompenpad van 11km. In te korten naar 9,5km",
+    landscape: "forest", // forest | dunes | heath | river
+    images: [
+      { src: "images/paleis1.jpg", alt: "Ugcheler Markepad", caption: "Ugcheler Markepad" },
+      "images/paleis2.jpg",
+      "images/paleis3.jpg",
+    ],
+    intro: "In de sprengen leeft de beekprik, een zeldzaam visje. Kom in het voorjaar terug, dan kun je soms zien paaien🙏",
+    description: "",
+    instagramUrl: "https://www.instagram.com/sam.runninggirl/",
+  },
+      {
+    day: 17,
+    title: "Meer van Nisramont",
+    location: "Lac de Nisramont",
+    coords: [50.1443, 5.6692]
+    parking: "Barrage de Nisramont",
+    parkingQuery: "Barrage de Nisramont",
+    parkingCoords: null, // optioneel, bijv. [52.24, 5.93]
+    distance: "14km",
+    routes: "14km lang het meer van Nisramont en de ourthe. Volg de rode ruit",
+    landscape: "forest", // forest | dunes | heath | river
+    images: [
+      { src: "images/paleis1.jpg", alt: "Lac de Nisramont", caption: "Lac de Nisramont" },
+      "images/paleis2.jpg",
+      "images/paleis3.jpg",
+    ],
+    intro: "Je hebt hier weinig bereik met je telefoon, goed op letten. En neem voldoende eten en drinken mee. Je komt niks tegen onderweg🙏",
+    description: "",
+    instagramUrl: "https://www.instagram.com/sam.runninggirl/",
+  },
+        {
+    day: 18,
+    title: "N70 Berg en Dal",
+    location: "Berg en Dal",
+    coords: [51.8157, 5.9437]
+    parking: "Parkeerplaats De Holderurn",
+    parkingQuery: "Parkeerplaats de Holderurn",
+    parkingCoords: null, // optioneel, bijv. [52.24, 5.93]
+    distance: "14km",
+    routes: "14,2km en 375 hoogtemeters. Volg de groene paaltjes ",
+    landscape: "forest", // forest | dunes | heath | river
+    images: [
+      { src: "images/paleis1.jpg", alt: "N70 natuurroute", caption: "N70 natuurroute" },
+      "images/paleis2.jpg",
+      "images/paleis3.jpg",
+    ],
+    intro: "De N70 is enorm populair bij runners en wandelaars. In het weekend kan het er best druk zijn🙏",
+    description: "",
+    instagramUrl: "https://www.instagram.com/sam.runninggirl/",
+  },
+        {
+    day: 19,
+    title: "Vertical track Coo",
+    location: "Coo",
+    coords: [50.39102, 5.87359]
+    parking: "parkeerplaats Petit-coo",
+    parkingQuery: "parkeerplaats Petit-coo",
+    parkingCoords: null, // optioneel, bijv. [52.24, 5.93]
+    distance: "1,2km",
+    routes: "1,2km en 265 hoogtemeters. Stijging van 22% gemiddeld",
+    landscape: "forest", // forest | dunes | heath | river
+    images: [
+      { src: "images/paleis1.jpg", alt: "Vertical track Coo", caption: "Vertical track Coo" },
+      "images/paleis2.jpg",
+      "images/paleis3.jpg",
+    ],
+    intro: "Goed om te weten, let op bij het oversteken naar het start punt🙏",
+    description: "",
+    instagramUrl: "https://www.instagram.com/sam.runninggirl/",
+  },
+  // Dagen 20 t/m 24: hier toevoegen. Check foto's elke dag. & Link naar juiste instagram reel.
 ];
