@@ -333,7 +333,7 @@ window.TRAILS = [
     location: "Ugchelen",
     coords: [52.1848178, 5.933306]
     parking: "Bospaviljoen 't Leesten",
-    parkingQuery: "Bospaviljoen 't Leesten''",
+    parkingQuery: "Bospaviljoen 't Leesten",
     parkingCoords: null, // optioneel, bijv. [52.24, 5.93]
     distance: "11km",
     routes: "Klompenpad van 11km. In te korten naar 9,5km",
@@ -376,7 +376,7 @@ window.TRAILS = [
     parkingQuery: "Parkeerplaats de Holderurn",
     parkingCoords: null, // optioneel, bijv. [52.24, 5.93]
     distance: "14km",
-    routes: "14,2km en 375 hoogtemeters. Volg de groene paaltjes ",
+    routes: "14,2km en 375 hoogtemeters. Volg de groene paaltjes",
     landscape: "forest", // forest | dunes | heath | river
     images: [
       { src: "images/paleis1.jpg", alt: "N70 natuurroute", caption: "N70 natuurroute" },
