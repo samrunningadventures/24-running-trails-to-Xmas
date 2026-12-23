@@ -409,8 +409,8 @@ window.TRAILS = [
     title: "Stuibenfallen en plansee",
     location: "Reutte",
     coords: [47.493066, 10.750144],
-    parking: "P Stuibenfallen",
-    parkingQuery: "P Stuibenfallen",
+    parking: "Oberer Parkplatz Am stuibenfall",
+    parkingQuery: "Oberer Parkplatz Am stuibenfall",
     parkingCoords: null, // optioneel, bijv. [52.24, 5.93]
     distance: "12,5km",
     routes: "12,5km. Volg bordjes stuibenfalle, naar Plansee, naar Heiterwangersee. Dezelfde weg terug alleen dan naar Ministersteig.",
@@ -446,7 +446,7 @@ window.TRAILS = [
   },
   {
     day: 22,
-    title: "Ermelose heid",
+    title: "Ermelose heide",
     location: "Ermelo",
     coords: [52.2782878, 5.6696685],
     parking: "Parkeerplaats Schaapskooi Ermelo",
