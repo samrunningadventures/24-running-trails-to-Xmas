@@ -404,7 +404,7 @@ window.TRAILS = [
     description: "",
     instagramUrl: "https://www.instagram.com/reels/DhI_MHqTL2X/",
   },
-    {
+  {
     day: 20,
     title: "Stuibenfallen en plansee",
     location: "Reutte",
@@ -416,8 +416,9 @@ window.TRAILS = [
     routes: "12,5km. Volg bordjes stuibenfalle, naar Plansee, naar Heiterwangersee. Dezelfde weg terug alleen dan naar Ministersteig.",
     landscape: "forest", // forest | dunes | heath | river
     images: [
-      "images/dag19.PNG",
-      "images/dag19-1.PNG"
+      "images/d20.PNG",
+      "images/d20-2.PNG",
+      "images/d20-3.jpeg"
     ],
     intro: "Ik was er rond 09.00 uur en had de route bijna helemaal voor mezelf🙏",
     description: "",
@@ -435,8 +436,9 @@ window.TRAILS = [
     routes: "Ronde van 7,5km uitgezet. Ga je over de brug dan kort je hem in naar ca. 5km",
     landscape: "forest", // forest | dunes | heath | river
     images: [
-      "images/dag19.PNG",
-      "images/dag19-1.PNG"
+      "images/d21.PNG",
+      "images/d21-2.PNG",
+      "images/d21-3.jpeg"
     ],
     intro: "Leuk te combineren met een run en dip🙏",
     description: "",
@@ -454,8 +456,8 @@ window.TRAILS = [
     routes: "Verschillende routes, bij de start vind je een bord",
     landscape: "forest", // forest | dunes | heath | river
     images: [
-      "images/dag19.PNG",
-      "images/dag19-1.PNG"
+      "images/d22.PNG",
+      "images/d22-2.jpeg"
     ],
     intro: "In maart is er een lammetjes dag. Zeker de moeite waard dan🙏",
     description: "",
@@ -465,7 +467,7 @@ window.TRAILS = [
     day: 23,
     title: "Sint Anthonis",
     location: "Sint Anthonis",
-    coords: [51.6265, 5.8612], 
+    coords: [51.6265, 5.8612],
     parking: "Natuurpoort de Heksenboom en parkeerplats wandelroutes staatsbosbeheer",
     parkingQuery: "Natuurpoort de Heksenboom en parkeerplats wandelroutes staatsbosbeheer",
     parkingCoords: null, // optioneel, bijv. [52.24, 5.93]
@@ -473,8 +475,9 @@ window.TRAILS = [
     routes: "Gele route van 6,6km (in te korten naar 3km) en groene route van 13,4km",
     landscape: "forest", // forest | dunes | heath | river
     images: [
-      "images/dag19.PNG",
-      "images/dag19-1.PNG"
+      "images/d23.PNG",
+      "images/d23-2.PNG",
+      "images/d23-3.PNG"
     ],
     intro: "Spot jij de schotse hooglanders?🙏",
     description: "",
@@ -492,8 +495,9 @@ window.TRAILS = [
     routes: "Volg de bordjes van de duivelse acht",
     landscape: "forest", // forest | dunes | heath | river
     images: [
-      "images/dag19.PNG",
-      "images/dag19-1.PNG"
+      "images/d24.jpeg",
+      "images/d24-2.jpeg",
+      "images/d24-3.PNG"
     ],
     intro: "Maak een kleine omwweg naar de Irrel Waterval, is de moeite waard.🙏",
     description: "",
