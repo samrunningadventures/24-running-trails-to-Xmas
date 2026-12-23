@@ -404,5 +404,100 @@ window.TRAILS = [
     description: "",
     instagramUrl: "https://www.instagram.com/reels/DhI_MHqTL2X/",
   },
-  // Dagen 20 t/m 24: hier toevoegen. Check foto's elke dag. & Link naar juiste instagram reel.
+    {
+    day: 20,
+    title: "Stuibenfallen en plansee",
+    location: "Reutte",
+    coords: [47.493066, 10.750144],
+    parking: "P Stuibenfallen",
+    parkingQuery: "P Stuibenfallen",
+    parkingCoords: null, // optioneel, bijv. [52.24, 5.93]
+    distance: "12,5km",
+    routes: "12,5km. Volg bordjes stuibenfalle, naar Plansee, naar Heiterwangersee. Dezelfde weg terug alleen dan naar Ministersteig.",
+    landscape: "forest", // forest | dunes | heath | river
+    images: [
+      "images/dag19.PNG",
+      "images/dag19-1.PNG"
+    ],
+    intro: "Ik was er rond 09.00 uur en had de route bijna helemaal voor mezelf🙏",
+    description: "",
+    instagramUrl: "https://www.instagram.com/reels/DhI_MHqTL2X/",
+  },
+  {
+    day: 21,
+    title: "Bussloo",
+    location: "Voorst",
+    coords: [52.2016, 6.1119],
+    parking: "Recreatiegebied Bussloo",
+    parkingQuery: "Recreatiegebied Bussloo",
+    parkingCoords: null, // optioneel, bijv. [52.24, 5.93]
+    distance: "7,5",
+    routes: "Ronde van 7,5km uitgezet. Ga je over de brug dan kort je hem in naar ca. 5km",
+    landscape: "forest", // forest | dunes | heath | river
+    images: [
+      "images/dag19.PNG",
+      "images/dag19-1.PNG"
+    ],
+    intro: "Leuk te combineren met een run en dip🙏",
+    description: "",
+    instagramUrl: "https://www.instagram.com/reels/DhI_MHqTL2X/",
+  },
+  {
+    day: 22,
+    title: "Ermelose heid",
+    location: "Ermelo",
+    coords: [52.2782878, 5.6696685],
+    parking: "Parkeerplaats Schaapskooi Ermelo",
+    parkingQuery: "Parkeerplaats Schaapskooi Ermelo",
+    parkingCoords: null, // optioneel, bijv. [52.24, 5.93]
+    distance: "3-13km",
+    routes: "Verschillende routes, bij de start vind je een bord",
+    landscape: "forest", // forest | dunes | heath | river
+    images: [
+      "images/dag19.PNG",
+      "images/dag19-1.PNG"
+    ],
+    intro: "In maart is er een lammetjes dag. Zeker de moeite waard dan🙏",
+    description: "",
+    instagramUrl: "https://www.instagram.com/reels/DhI_MHqTL2X/",
+  },
+  {
+    day: 23,
+    title: "Sint Anthonis",
+    location: "Sint Anthonis",
+    coords: [51.6265, 5.8612], 
+    parking: "Natuurpoort de Heksenboom en parkeerplats wandelroutes staatsbosbeheer",
+    parkingQuery: "Natuurpoort de Heksenboom en parkeerplats wandelroutes staatsbosbeheer",
+    parkingCoords: null, // optioneel, bijv. [52.24, 5.93]
+    distance: "6,6km en 13,4km",
+    routes: "Gele route van 6,6km (in te korten naar 3km) en groene route van 13,4km",
+    landscape: "forest", // forest | dunes | heath | river
+    images: [
+      "images/dag19.PNG",
+      "images/dag19-1.PNG"
+    ],
+    intro: "Spot jij de schotse hooglanders?🙏",
+    description: "",
+    instagramUrl: "https://www.instagram.com/reels/DhI_MHqTL2X/",
+  },
+  {
+    day: 24,
+    title: "Teuflissche acht, duivels acht",
+    location: "Ernzen",
+    coords: [49.8425533, 6.4343774],
+    parking: "Parkplatz Teufelsschluch und Dinosaurierpark",
+    parkingQuery: "Parkplatz Teufelsschluch und Dinosaurierpark",
+    parkingCoords: null, // optioneel, bijv. [52.24, 5.93]
+    distance: "7,5km",
+    routes: "Volg de bordjes van de duivelse acht",
+    landscape: "forest", // forest | dunes | heath | river
+    images: [
+      "images/dag19.PNG",
+      "images/dag19-1.PNG"
+    ],
+    intro: "Maak een kleine omwweg naar de Irrel Waterval, is de moeite waard.🙏",
+    description: "",
+    instagramUrl: "https://www.instagram.com/reels/DhI_MHqTL2X/",
+  },
+  // Check foto's elke dag. & Link naar juiste instagram reel. Verder its doneee
 ];
