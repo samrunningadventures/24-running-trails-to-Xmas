@@ -503,5 +503,5 @@ window.TRAILS = [
     description: "",
     instagramUrl: "https://www.instagram.com/reels/DhI_MHqTL2X/",
   },
-  // Check foto's elke dag. & Link naar juiste instagram reel. Verder its doneee
+  // Check foto's elke dag. & Link naar juiste instagram reel. Check alle parkeerplekken.
 ];
